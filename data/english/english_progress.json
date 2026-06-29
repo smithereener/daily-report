@@ -1,0 +1,42 @@
+{
+  "last_updated": "2026-01-12",
+  "total_practice_days": 3,
+  "current_level": {
+    "fluency": 5.5,
+    "grammar": 5.0,
+    "vocabulary": 6.0,
+    "overall": 5.5
+  },
+  "history": [
+    {
+      "date": "2026-01-10",
+      "overall": 4.5
+    },
+    {
+      "date": "2026-01-11",
+      "overall": 5.0
+    },
+    {
+      "date": "2026-01-12",
+      "overall": 5.5
+    }
+  ],
+  "top_errors": [
+    {
+      "type": "past_tense",
+      "count": 15,
+      "trend": "improving"
+    },
+    {
+      "type": "word_choice",
+      "count": 10,
+      "trend": "ongoing"
+    },
+    {
+      "type": "article",
+      "count": 5,
+      "trend": "ongoing"
+    }
+  ],
+  "level_label": "Elementary"
+}

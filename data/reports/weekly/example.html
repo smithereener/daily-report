@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Weekly Report — Example Week</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #f0f2f5; color: #1a1f36; padding: 40px; }
+  .container { max-width: 960px; margin: 0 auto; }
+  h1 { font-size: 24px; font-weight: 700; margin-bottom: 4px; }
+  .subtitle { color: #6b7280; font-size: 13px; margin-bottom: 28px; }
+  .section { background: #fff; border-radius: 12px; padding: 24px; box-shadow: 0 1px 3px rgba(0,0,0,0.06); margin-bottom: 20px; }
+  .section h2 { font-size: 16px; font-weight: 600; margin-bottom: 16px; }
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 12px; margin-bottom: 20px; }
+  .stat-card { background: #f8fafc; border-radius: 10px; padding: 16px; text-align: center; }
+  .stat-card .num { font-size: 24px; font-weight: 700; }
+  .stat-card .label { font-size: 11px; color: #6b7280; margin-top: 2px; }
+  .day-card { border: 1px solid #e5e7eb; border-radius: 10px; overflow: hidden; margin-bottom: 12px; }
+  .day-header { padding: 12px 16px; font-weight: 600; font-size: 14px; border-bottom: 1px solid #e5e7eb; display: flex; align-items: center; gap: 10px; }
+  .day-body { padding: 12px 16px; }
+  .task-entry { margin-bottom: 12px; border-left: 3px solid #e5e7eb; padding-left: 12px; }
+  .task-entry:last-child { margin-bottom: 0; }
+  .task-entry .tid { font-size: 11px; font-weight: 600; color: #6b7280; }
+  .task-entry .tname { font-size: 13px; font-weight: 600; }
+  .badge { font-size: 10px; font-weight: 500; padding: 2px 8px; border-radius: 8px; color: #fff; display: inline-block; }
+  .task-entry .tprog { font-size: 12px; color: #4b5563; line-height: 1.5; margin-top: 4px; }
+  .task-entry .tblocks { font-size: 11px; color: #dc2626; margin-top: 4px; }
+  .highlight { background: #eff6ff; border: 1px solid #dbeafe; border-radius: 8px; padding: 14px 16px; margin-bottom: 12px; }
+  .highlight p { font-size: 13px; color: #1e40af; line-height: 1.6; }
+  .eng-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  .eng-table th { text-align: left; padding: 8px 12px; background: #f8fafc; font-weight: 600; border-bottom: 2px solid #e5e7eb; }
+  .eng-table td { padding: 8px 12px; border-bottom: 1px solid #f3f4f6; }
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>Weekly Report</h1>
+  <div class="subtitle">Example Week — 3 Work Days · Generated Jan 13, 2026</div>
+
+  <div class="stats">
+    <div class="stat-card"><div class="num">3</div><div class="label">Work Days</div></div>
+    <div class="stat-card"><div class="num">5</div><div class="label">Tasks Worked</div></div>
+    <div class="stat-card"><div class="num">2</div><div class="label">English Practice</div></div>
+  </div>
+
+  <div class="section"><h2>Work Timeline</h2>
+    <div class="day-card">
+      <div class="day-header">2026-01-12 (Mon)</div>
+      <div class="day-body">
+        <div class="task-entry" style="border-left-color:#3b82f6">
+          <div class="tmeta"><span class="tid">EXAMPLE-001</span><span class="badge" style="background:#22c55e">Active</span></div>
+          <div class="tname">Authentication system migration</div>
+          <div class="tprog">Started QA testing in staging. Token refresh timing issue identified.</div>
+          <div class="tblocks">⛔ Token refresh timing issue - needs code fix</div>
+        </div>
+        <div class="task-entry" style="border-left-color:#3b82f6">
+          <div class="tmeta"><span class="tid">EXAMPLE-002</span><span class="badge" style="background:#3b82f6">In Progress</span></div>
+          <div class="tname">Database performance optimization</div>
+          <div class="tprog">Composite indexes implemented. Query time 3.2s to 1.1s.</div>
+        </div>
+        <div class="task-entry" style="border-left-color:#3b82f6">
+          <div class="tmeta"><span class="tid">EXAMPLE-003</span><span class="badge" style="background:#22c55e">Active</span></div>
+          <div class="tname">API gateway security review</div>
+          <div class="tprog">Reviewed WAF rules with DevOps. Three rules need to be added.</div>
+        </div>
+      </div>
+    </div>
+    <div class="day-card">
+      <div class="day-header">2026-01-13 (Tue)</div>
+      <div class="day-body">
+        <div class="task-entry" style="border-left-color:#3b82f6">
+          <div class="tmeta"><span class="tid">EXAMPLE-003</span><span class="badge" style="background:#22c55e">Active</span></div>
+          <div class="tname">API gateway security review</div>
+          <div class="tprog">Three new WAF rules implemented and tested in staging. Rate limiting validated.</div>
+        </div>
+        <div class="task-entry" style="border-left-color:#3b82f6">
+          <div class="tmeta"><span class="tid">EXAMPLE-001</span><span class="badge" style="background:#22c55e">Active</span></div>
+          <div class="tname">Authentication system migration</div>
+          <div class="tprog">Token refresh bug fixed (race condition). All QA tests passed.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section"><h2>Weekly Recap</h2>
+    <div class="highlight" style="border-left:4px solid #3b82f6">
+      <p><strong>Authentication system migration</strong> <span style="color:#6b7280;font-size:12px">(Infrastructure)</span></p>
+      <p style="margin-top:4px"><b>2026-01-12</b>: QA testing started. Token refresh bug found.</p>
+      <p style="margin-top:4px"><b>2026-01-13</b>: Bug fixed (race condition). Ready for production.</p>
+    </div>
+    <div class="highlight" style="border-left:4px solid #3b82f6">
+      <p><strong>Database performance optimization</strong> <span style="color:#6b7280;font-size:12px">(Backend)</span></p>
+      <p style="margin-top:4px"><b>2026-01-12</b>: Composite indexes reduced query time from 3.2s to 1.1s (40% improvement).</p>
+    </div>
+    <div class="highlight" style="border-left:4px solid #3b82f6">
+      <p><strong>API gateway security review</strong> <span style="color:#6b7280;font-size:12px">(Security)</span></p>
+      <p style="margin-top:4px"><b>2026-01-12</b>: WAF rules reviewed with DevOps.</p>
+      <p style="margin-top:4px"><b>2026-01-13</b>: Three WAF rules implemented and tested.</p>
+    </div>
+  </div>
+
+  <div class="section"><h2>English Progress</h2>
+    <table class="eng-table">
+      <tr><th>Date</th><th>Fluency</th><th>Grammar</th><th>Vocabulary</th><th>Overall</th></tr>
+      <tr><td>2026-01-12</td><td>5.5</td><td>5.0</td><td>6.0</td><td><strong>5.5</strong></td></tr>
+      <tr><td>2026-01-13</td><td>6.0</td><td>5.5</td><td>6.0</td><td><strong>5.8</strong></td></tr>
+      <tr style="background:#f8fafc"><td><strong>Avg</strong></td><td>5.75</td><td>5.25</td><td>6.0</td><td><strong>5.65</strong></td></tr>
+    </table>
+    <p style="font-size:13px;color:#6b7280;margin-top:10px">Trend: 📈 Up (5.5 → 5.8) · 2 practice sessions</p>
+  </div>
+</div>
+</body>
+</html>

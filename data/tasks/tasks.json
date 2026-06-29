@@ -1,0 +1,88 @@
+{
+  "tasks": [
+    {
+      "id": "EXAMPLE-001",
+      "name": "Authentication system migration",
+      "category": "Infrastructure",
+      "status": "active",
+      "priority": "high",
+      "sprint": "Sprint 3",
+      "created": "2026-01-10",
+      "progress": "Migration plan drafted, waiting for QA environment access. Database schema changes reviewed and approved.",
+      "plan": "Start QA testing this week",
+      "blocks": [
+        "QA environment not yet provisioned"
+      ]
+    },
+    {
+      "id": "EXAMPLE-002",
+      "name": "Database performance optimization",
+      "category": "Backend",
+      "status": "in_progress",
+      "priority": "high",
+      "sprint": "Sprint 3",
+      "created": "2026-01-08",
+      "progress": "Slow query analysis completed. Top 3 bottlenecks identified and indexed. 40% improvement on main query.",
+      "plan": "Continue optimizing remaining queries"
+    },
+    {
+      "id": "EXAMPLE-003",
+      "name": "API gateway security review",
+      "category": "Security",
+      "status": "active",
+      "priority": "critical",
+      "sprint": "Sprint 3",
+      "created": "2026-01-05",
+      "progress": "Initial review of rate limiting and authentication middleware completed. WAF rules need updating for new endpoints.",
+      "plan": "Coordinate with DevOps team on WAF rule update"
+    },
+    {
+      "id": "EXAMPLE-004",
+      "name": "Log aggregation pipeline",
+      "category": "Observability",
+      "status": "blocked",
+      "priority": "high",
+      "sprint": "Sprint 2",
+      "created": "2025-12-15",
+      "progress": "Pipeline design finalized. Firehose configuration ready but waiting for IAM policy approval.",
+      "blocks": [
+        "IAM policy pending security team review"
+      ],
+      "plan": "Follow up with security team"
+    },
+    {
+      "id": "EXAMPLE-005",
+      "name": "User notification service upgrade",
+      "category": "Backend",
+      "status": "backlog",
+      "priority": "low",
+      "sprint": "Sprint 4",
+      "created": "2026-01-02"
+    },
+    {
+      "id": "EXAMPLE-006",
+      "name": "Monthly vulnerability report",
+      "category": "Reporting",
+      "status": "done",
+      "priority": "medium",
+      "sprint": "Sprint 2",
+      "created": "2025-12-20"
+    },
+    {
+      "id": "SPOKEN-001",
+      "name": "Team onboarding documentation",
+      "category": "Documentation",
+      "status": "active",
+      "priority": "medium",
+      "created": "2026-01-10",
+      "source": "spoken",
+      "progress": "Drafting runbook for new team members. Architecture diagram pending review."
+    }
+  ],
+  "last_updated": "2026-01-12",
+  "task_count": {
+    "active": 6,
+    "done": 1,
+    "total": 7
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "date": "2026-01-13",
+  "tasks": [
+    {
+      "id": "EXAMPLE-003",
+      "name": "API gateway security review",
+      "status": "active",
+      "progress": "Implemented three new WAF rules for the upcoming API endpoints. Rules tested and deployed to staging. Rate limiting thresholds validated with load testing. Awaiting security team sign-off before pushing to production.",
+      "blocks": [],
+      "plan": "Get security team approval and deploy to production"
+    },
+    {
+      "id": "EXAMPLE-001",
+      "name": "Authentication system migration",
+      "status": "active",
+      "progress": "Fixed the token refresh timing issue. Root cause was a race condition between token expiry check and refresh call. Deployed fix to staging and re-ran QA tests. All login flows passed. Ready for production release pending manager approval.",
+      "blocks": [],
+      "plan": "Request production release approval"
+    }
+  ],
+  "english_raw": "Today I implemented three new WAF rules for the API gateway. I work with DevOps to test them in staging. The load testing show the rate limiting is working well. For the authentication migration, I fix the token refresh bug. The problem was race condition. The token check and the refresh was happen at the same time and cause error. After fix, all QA tests passed. I need the manager approval before go to production.",
+  "english_corrections": [
+    {
+      "original": "I work with DevOps to test them",
+      "corrected": "I worked with DevOps to test them",
+      "type": "past_tense",
+      "explanation": "\u4eca\u5929\u53d1\u751f\u7684\u4e8b\u7528\u8fc7\u53bb\u5f0f: work \u2192 worked"
+    },
+    {
+      "original": "The load testing show the rate limiting is working well",
+      "corrected": "The load testing showed the rate limiting is working well",
+      "type": "past_tense",
+      "explanation": "\u8fc7\u53e3\u8ff0\u4eca\u5929\u7684\u6d4b\u8bd5\u7ed3\u679c\u7528\u8fc7\u53bb\u5f0f: show \u2192 showed"
+    },
+    {
+      "original": "I fix the token refresh bug",
+      "corrected": "I fixed the token refresh bug",
+      "type": "past_tense",
+      "explanation": "\u4eca\u5929\u5df2\u5b8c\u6210\u7684\u4e8b\u7528\u8fc7\u53bb\u5f0f: fix \u2192 fixed"
+    },
+    {
+      "original": "The token check and the refresh was happen at the same time",
+      "corrected": "The token check and the refresh happened at the same time",
+      "type": "past_tense",
+      "explanation": "was happen \u6df7\u6dc6\u4e86\u88ab\u52a8\u548c\u4e3b\u52a8\u8bed\u6001\u3002\u8fd9\u91cc\u662f\u4e3b\u52a8\u8bed\u6001\uff0c\u5e94\u7528\u8fc7\u53bb\u5f0f: was happen \u2192 happened"
+    },
+    {
+      "original": "I need the manager approval before go to production",
+      "corrected": "I need manager approval before going to production",
+      "type": "article",
+      "explanation": "manager approval \u524d\u4e0d\u52a0 the\uff1bbefore \u540e\u52a8\u8bcd\u7528 -ing \u5f62\u5f0f: go \u2192 going"
+    }
+  ],
+  "english_score": {
+    "fluency": 6.0,
+    "grammar": 5.5,
+    "vocabulary": 6.0,
+    "overall": 5.8
+  },
+  "improvement_tips": [
+    "\u8fc7\u53e5\u65f6\u6001\u662f\u6700\u5927\u7684\u77ed\u677f\uff0c\u8bf4\u5b8c\u6bcf\u53e5\u8bdd\u60f3\u4e00\u4e0b\u52a8\u8bcd\u662f\u5426\u5e94\u7528\u8fc7\u53bb\u5f0f",
+    "before/after/when \u540e\u52a8\u8bcd\u7528 -ing: before going, after testing"
+  ],
+  "english_practice": true,
+  "note": "WAF rules implemented and tested. Auth migration token bug fixed. Ready for production."
+}
